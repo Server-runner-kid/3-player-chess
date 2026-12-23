@@ -1,0 +1,56 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-display: 'Outfit', system-ui, sans-serif;
+    --font-sans: 'DM Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  html,
+  body,
+  #root {
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-sans);
+    background-color: #302e2b;
+    color: #f1efea;
+  }
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+/* Smooth compositor-only piece glide */
+.chess-piece-glide {
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), opacity 160ms ease-out;
+  will-change: transform, opacity;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .chess-piece-glide {
+    transition: none;
+  }
+}
+
+/* Subtle custom scrollbar for move history */
+.chess-scroll::-webkit-scrollbar {
+  width: 6px;
+}
+.chess-scroll::-webkit-scrollbar-track {
+  background: #1d1b19;
+}
+.chess-scroll::-webkit-scrollbar-thumb {
+  background: #3d3a35;
+  border-radius: 3px;
+}
+.chess-scroll::-webkit-scrollbar-thumb:hover {
+  background: #4e4a44;
+}

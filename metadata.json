@@ -1,0 +1,6 @@
+{
+  "name": "TriChess — Three-Player Hexagonal Chess",
+  "description": "A tournament-grade 3-player hexagonal chess game with sleek piece animations, full tripartite rules, smart AI opponents, and local pass-and-play.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
